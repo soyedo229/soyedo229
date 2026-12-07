@@ -1,0 +1,86 @@
+[
+  {
+    "pt": "Antes de qualquer coisa, pergunte: o que mudou desde a última vez que funcionou?",
+    "en": "Before anything else, ask: what changed since the last time it worked?"
+  },
+  {
+    "pt": "Um print do erro vale mais do que \"deu um erro aqui\". Peça sempre a mensagem completa.",
+    "en": "A screenshot of the error beats \"something broke\". Always ask for the full message."
+  },
+  {
+    "pt": "`Ctrl + Shift + Esc` abre o Gerenciador de Tarefas direto, sem passar pelo `Ctrl + Alt + Del`.",
+    "en": "`Ctrl + Shift + Esc` opens Task Manager directly, no need for `Ctrl + Alt + Del`."
+  },
+  {
+    "pt": "`ipconfig /flushdns` resolve mais casos de \"o site não abre\" do que parece.",
+    "en": "`ipconfig /flushdns` fixes more \"the website won't load\" tickets than you'd expect."
+  },
+  {
+    "pt": "Documente a solução enquanto ela ainda está fresca. Você daqui a três meses vai agradecer.",
+    "en": "Write the fix down while it's still fresh. Future you will be grateful."
+  },
+  {
+    "pt": "`Win + Shift + S` captura só uma parte da tela. Ótimo para pedir prints sem expor dados sensíveis.",
+    "en": "`Win + Shift + S` captures part of the screen. Great for screenshots without exposing sensitive data."
+  },
+  {
+    "pt": "`sfc /scannow` (como administrador) verifica e repara arquivos corrompidos do Windows.",
+    "en": "`sfc /scannow` (as admin) checks and repairs corrupted Windows system files."
+  },
+  {
+    "pt": "Reproduza o problema antes de corrigir. Se você não consegue fazer quebrar, não sabe se consertou.",
+    "en": "Reproduce the issue before fixing it. If you can't make it break, you can't prove it's fixed."
+  },
+  {
+    "pt": "`ping` diz se a máquina responde; `tracert` mostra em que ponto do caminho a conexão para.",
+    "en": "`ping` tells you if a host responds; `tracert` shows where along the path the connection stops."
+  },
+  {
+    "pt": "Backup que nunca foi restaurado em teste é só uma esperança.",
+    "en": "A backup that has never been test-restored is just a hope."
+  },
+  {
+    "pt": "Em banco de produção, rode o `SELECT` com o mesmo `WHERE` antes de pensar em `UPDATE` ou `DELETE`.",
+    "en": "On a production database, run a `SELECT` with the same `WHERE` before any `UPDATE` or `DELETE`."
+  },
+  {
+    "pt": "O Visualizador de Eventos (`eventvwr.msc`) costuma contar o que o usuário não viu.",
+    "en": "Event Viewer (`eventvwr.msc`) usually tells you what the user didn't see."
+  },
+  {
+    "pt": "Reiniciar resolve, mas entender por que resolveu evita o próximo chamado.",
+    "en": "Rebooting fixes it, but understanding why it worked prevents the next ticket."
+  },
+  {
+    "pt": "Explique a solução com as palavras do usuário, não com as do sistema.",
+    "en": "Explain the fix in the user's words, not the system's."
+  },
+  {
+    "pt": "`Win + V` abre o histórico da área de transferência (depois de ativado nas configurações).",
+    "en": "`Win + V` opens clipboard history (once enabled in Settings)."
+  },
+  {
+    "pt": "Mude uma coisa de cada vez. Se mudar três e funcionar, você não sabe qual delas resolveu.",
+    "en": "Change one thing at a time. Change three and it works? You don't know which one fixed it."
+  },
+  {
+    "pt": "`netstat -ano` mostra quais processos estão usando cada porta. Útil quando \"a porta já está em uso\".",
+    "en": "`netstat -ano` shows which process is using each port. Handy for \"port already in use\"."
+  },
+  {
+    "pt": "Pergunte quando o problema começou e se acontece com outros usuários. Isso já elimina metade das hipóteses.",
+    "en": "Ask when it started and whether it affects other users. That alone rules out half the hypotheses."
+  },
+  {
+    "pt": "`git log --oneline --graph` dá uma visão rápida e limpa do histórico do projeto.",
+    "en": "`git log --oneline --graph` gives a quick, clean view of a project's history."
+  },
+  {
+    "pt": "Feche o chamado só depois de confirmar com o usuário. Resolvido para você não é resolvido para ele.",
+    "en": "Close the ticket only after the user confirms. Fixed for you isn't fixed for them."
+  },
+  {
+    "pt": "Antes de pedir a senha do usuário, veja se existe um jeito de resolver sem ela. Quase sempre existe.",
+    "en": "Before asking for a user's password, look for a way to fix it without one. There usually is."
+  }
+]

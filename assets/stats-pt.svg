@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="240" viewBox="0 0 400 240" role="img" aria-labelledby="title desc">
+<title id="title">Estatísticas no GitHub</title>
+<desc id="desc">Contribuições (12 meses): 0, Commits (12 meses): 0, Sequência atual: 0 dias, Maior sequência: 0 dias, Pull requests: 0, Repositórios: 0, Estrelas recebidas: 0, Seguidores: 0</desc>
+<style>
+.card { fill: #ffffff; stroke: #d0d7de; }
+.title { font: 600 16px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #1f2328; }
+.label { font: 400 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #59636e; }
+.value { font: 600 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #1f2328; }
+.accent { fill: #0969da; }
+.track { fill: #eaeef2; }
+.muted { font: 400 13px 'Segoe UI', Ubuntu, sans-serif; fill: #59636e; }
+.row { opacity: 0; animation: fade-in 0.45s ease-out forwards; }
+.bar { transform-box: fill-box; transform-origin: left; animation: grow 0.8s ease-out both; }
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@media (prefers-color-scheme: dark) {
+  .card { fill: #0d1117; stroke: #30363d; }
+  .title, .value { fill: #e6edf3; }
+  .label, .muted { fill: #9198a1; }
+  .accent { fill: #58a6ff; }
+  .track { fill: #21262d; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .row, .bar { animation: none; opacity: 1; }
+}
+</style>
+<rect class="card" x="0.5" y="0.5" rx="10" width="399" height="239"/>
+<text class="title" x="24" y="38">Estatísticas no GitHub</text>
+<g class="row" style="animation-delay:0ms"><text class="label" x="24" y="72">Contribuições (12 meses)</text><text class="value accent" x="376" y="72" text-anchor="end">0</text></g>
+<g class="row" style="animation-delay:70ms"><text class="label" x="24" y="93">Commits (12 meses)</text><text class="value" x="376" y="93" text-anchor="end">0</text></g>
+<g class="row" style="animation-delay:140ms"><text class="label" x="24" y="114">Sequência atual</text><text class="value accent" x="376" y="114" text-anchor="end">0 dias</text></g>
+<g class="row" style="animation-delay:210ms"><text class="label" x="24" y="135">Maior sequência</text><text class="value" x="376" y="135" text-anchor="end">0 dias</text></g>
+<g class="row" style="animation-delay:280ms"><text class="label" x="24" y="156">Pull requests</text><text class="value" x="376" y="156" text-anchor="end">0</text></g>
+<g class="row" style="animation-delay:350ms"><text class="label" x="24" y="177">Repositórios</text><text class="value" x="376" y="177" text-anchor="end">0</text></g>
+<g class="row" style="animation-delay:420ms"><text class="label" x="24" y="198">Estrelas recebidas</text><text class="value" x="376" y="198" text-anchor="end">0</text></g>
+<g class="row" style="animation-delay:490ms"><text class="label" x="24" y="219">Seguidores</text><text class="value" x="376" y="219" text-anchor="end">0</text></g>
+</svg>

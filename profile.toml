@@ -1,0 +1,20 @@
+# Configuração do atualizador automático do perfil.
+# Depois de alterar este arquivo, o workflow "Atualizar perfil" roda sozinho no próximo push.
+
+[github]
+username = "soyedo229"
+
+[activity]
+limit = 6
+
+[languages]
+limit = 6
+ignore = ["HTML", "CSS", "Dockerfile", "Makefile"]
+
+[[readme]]
+locale = "pt"
+path = "README.md"
+
+[[readme]]
+locale = "en"
+path = "README.en.md"

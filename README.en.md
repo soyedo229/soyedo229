@@ -48,7 +48,7 @@ class Edu:
 ## Recent activity
 
 <!-- ACTIVITY:START -->
-_The first automatic update hasn't run yet._
+_No recent public activity._
 <!-- ACTIVITY:END -->
 
 ## Support tip of the day

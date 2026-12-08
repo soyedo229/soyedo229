@@ -48,13 +48,13 @@ class Edu:
 ## Atividade recente
 
 <!-- ACTIVITY:START -->
-_Nenhuma atividade pública recente._
+- 🌍 Tornou público o repositório [soyedo229/soyedo229](https://github.com/soyedo229/soyedo229) <sub>· 07/12/2026</sub>
 <!-- ACTIVITY:END -->
 
 ## Dica de suporte do dia
 
 <!-- TIP:START -->
-> 💡 Um print do erro vale mais do que "deu um erro aqui". Peça sempre a mensagem completa.
+> 💡 `Ctrl + Shift + Esc` abre o Gerenciador de Tarefas direto, sem passar pelo `Ctrl + Alt + Del`.
 <!-- TIP:END -->
 
 ## Contribuições
@@ -83,5 +83,5 @@ O código está em [`src/profile_updater`](src/profile_updater), os testes em [`
 </details>
 
 <div align="center">
-<sub><!-- UPDATED:START -->Atualizado automaticamente em 07/12/2026<!-- UPDATED:END --></sub>
+<sub><!-- UPDATED:START -->Atualizado automaticamente em 08/12/2026<!-- UPDATED:END --></sub>
 </div>

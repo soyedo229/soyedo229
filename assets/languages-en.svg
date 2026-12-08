@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="240" viewBox="0 0 400 240" role="img" aria-labelledby="title desc">
 <title id="title">Most Used Languages</title>
-<desc id="desc">No public code here yet.</desc>
+<desc id="desc">Python 100%</desc>
 <style>
 .card { fill: #ffffff; stroke: #d0d7de; }
 .title { font: 600 16px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #1f2328; }
@@ -26,5 +26,5 @@
 </style>
 <rect class="card" x="0.5" y="0.5" rx="10" width="399" height="239"/>
 <text class="title" x="24" y="38">Most Used Languages</text>
-<text class="muted" x="24" y="80">No public code here yet.</text>
+<g class="row" style="animation-delay:0ms"><text class="value" x="24" y="70">Python</text><text class="label" x="376" y="70" text-anchor="end">100.0%</text><rect class="track" x="24" y="77" rx="3" width="352" height="6"/><rect class="bar" style="animation-delay:150ms" x="24" y="77" rx="3" width="352.0" height="6" fill="#3572A5"/></g>
 </svg>

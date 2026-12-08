@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="240" viewBox="0 0 400 240" role="img" aria-labelledby="title desc">
 <title id="title">GitHub Stats</title>
-<desc id="desc">Contributions (12 months): 3, Commits (12 months): 1, Current streak: 1 day, Longest streak: 1 day, Pull requests: 0, Repositories: 0, Stars earned: 0, Followers: 0</desc>
+<desc id="desc">Contributions (12 months): 3, Commits (12 months): 1, Current streak: 1 day, Longest streak: 1 day, Pull requests: 0, Repositories: 1, Stars earned: 0, Followers: 0</desc>
 <style>
 .card { fill: #ffffff; stroke: #d0d7de; }
 .title { font: 600 16px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #1f2328; }
@@ -31,7 +31,7 @@
 <g class="row" style="animation-delay:140ms"><text class="label" x="24" y="114">Current streak</text><text class="value accent" x="376" y="114" text-anchor="end">1 day</text></g>
 <g class="row" style="animation-delay:210ms"><text class="label" x="24" y="135">Longest streak</text><text class="value" x="376" y="135" text-anchor="end">1 day</text></g>
 <g class="row" style="animation-delay:280ms"><text class="label" x="24" y="156">Pull requests</text><text class="value" x="376" y="156" text-anchor="end">0</text></g>
-<g class="row" style="animation-delay:350ms"><text class="label" x="24" y="177">Repositories</text><text class="value" x="376" y="177" text-anchor="end">0</text></g>
+<g class="row" style="animation-delay:350ms"><text class="label" x="24" y="177">Repositories</text><text class="value" x="376" y="177" text-anchor="end">1</text></g>
 <g class="row" style="animation-delay:420ms"><text class="label" x="24" y="198">Stars earned</text><text class="value" x="376" y="198" text-anchor="end">0</text></g>
 <g class="row" style="animation-delay:490ms"><text class="label" x="24" y="219">Followers</text><text class="value" x="376" y="219" text-anchor="end">0</text></g>
 </svg>

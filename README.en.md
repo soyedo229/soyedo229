@@ -48,13 +48,13 @@ class Edu:
 ## Recent activity
 
 <!-- ACTIVITY:START -->
-_No recent public activity._
+- 🌍 Made [soyedo229/soyedo229](https://github.com/soyedo229/soyedo229) public <sub>· Dec 7, 2026</sub>
 <!-- ACTIVITY:END -->
 
 ## Support tip of the day
 
 <!-- TIP:START -->
-> 💡 A screenshot of the error beats "something broke". Always ask for the full message.
+> 💡 `Ctrl + Shift + Esc` opens Task Manager directly, no need for `Ctrl + Alt + Del`.
 <!-- TIP:END -->
 
 ## Contributions
@@ -83,5 +83,5 @@ Source code lives in [`src/profile_updater`](src/profile_updater), tests in [`te
 </details>
 
 <div align="center">
-<sub><!-- UPDATED:START -->Automatically updated on Dec 7, 2026<!-- UPDATED:END --></sub>
+<sub><!-- UPDATED:START -->Automatically updated on Dec 8, 2026<!-- UPDATED:END --></sub>
 </div>

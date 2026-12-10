@@ -54,7 +54,7 @@ class Edu:
 ## Support tip of the day
 
 <!-- TIP:START -->
-> 💡 `Ctrl + Shift + Esc` opens Task Manager directly, no need for `Ctrl + Alt + Del`.
+> 💡 `ipconfig /flushdns` fixes more "the website won't load" tickets than you'd expect.
 <!-- TIP:END -->
 
 ## Contributions
@@ -83,5 +83,5 @@ Source code lives in [`src/profile_updater`](src/profile_updater), tests in [`te
 </details>
 
 <div align="center">
-<sub><!-- UPDATED:START -->Automatically updated on Dec 8, 2026<!-- UPDATED:END --></sub>
+<sub><!-- UPDATED:START -->Automatically updated on Dec 9, 2026<!-- UPDATED:END --></sub>
 </div>

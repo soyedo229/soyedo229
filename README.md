@@ -54,7 +54,7 @@ class Edu:
 ## Dica de suporte do dia
 
 <!-- TIP:START -->
-> 💡 `Ctrl + Shift + Esc` abre o Gerenciador de Tarefas direto, sem passar pelo `Ctrl + Alt + Del`.
+> 💡 `ipconfig /flushdns` resolve mais casos de "o site não abre" do que parece.
 <!-- TIP:END -->
 
 ## Contribuições
@@ -83,5 +83,5 @@ O código está em [`src/profile_updater`](src/profile_updater), os testes em [`
 </details>
 
 <div align="center">
-<sub><!-- UPDATED:START -->Atualizado automaticamente em 08/12/2026<!-- UPDATED:END --></sub>
+<sub><!-- UPDATED:START -->Atualizado automaticamente em 09/12/2026<!-- UPDATED:END --></sub>
 </div>

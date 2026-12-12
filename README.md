@@ -54,7 +54,7 @@ class Edu:
 ## Dica de suporte do dia
 
 <!-- TIP:START -->
-> 💡 Documente a solução enquanto ela ainda está fresca. Você daqui a três meses vai agradecer.
+> 💡 `Win + Shift + S` captura só uma parte da tela. Ótimo para pedir prints sem expor dados sensíveis.
 <!-- TIP:END -->
 
 ## Contribuições
@@ -83,5 +83,5 @@ O código está em [`src/profile_updater`](src/profile_updater), os testes em [`
 </details>
 
 <div align="center">
-<sub><!-- UPDATED:START -->Atualizado automaticamente em 10/12/2026<!-- UPDATED:END --></sub>
+<sub><!-- UPDATED:START -->Atualizado automaticamente em 11/12/2026<!-- UPDATED:END --></sub>
 </div>

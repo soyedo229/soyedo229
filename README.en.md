@@ -54,7 +54,7 @@ class Edu:
 ## Support tip of the day
 
 <!-- TIP:START -->
-> 💡 `Win + Shift + S` captures part of the screen. Great for screenshots without exposing sensitive data.
+> 💡 `sfc /scannow` (as admin) checks and repairs corrupted Windows system files.
 <!-- TIP:END -->
 
 ## Contributions
@@ -83,5 +83,5 @@ Source code lives in [`src/profile_updater`](src/profile_updater), tests in [`te
 </details>
 
 <div align="center">
-<sub><!-- UPDATED:START -->Automatically updated on Dec 11, 2026<!-- UPDATED:END --></sub>
+<sub><!-- UPDATED:START -->Automatically updated on Dec 12, 2026<!-- UPDATED:END --></sub>
 </div>

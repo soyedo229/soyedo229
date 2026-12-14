@@ -54,7 +54,7 @@ class Edu:
 ## Dica de suporte do dia
 
 <!-- TIP:START -->
-> 💡 `sfc /scannow` (como administrador) verifica e repara arquivos corrompidos do Windows.
+> 💡 Reproduza o problema antes de corrigir. Se você não consegue fazer quebrar, não sabe se consertou.
 <!-- TIP:END -->
 
 ## Contribuições
@@ -83,5 +83,5 @@ O código está em [`src/profile_updater`](src/profile_updater), os testes em [`
 </details>
 
 <div align="center">
-<sub><!-- UPDATED:START -->Atualizado automaticamente em 12/12/2026<!-- UPDATED:END --></sub>
+<sub><!-- UPDATED:START -->Atualizado automaticamente em 13/12/2026<!-- UPDATED:END --></sub>
 </div>

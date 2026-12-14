@@ -54,7 +54,7 @@ class Edu:
 ## Support tip of the day
 
 <!-- TIP:START -->
-> 💡 `sfc /scannow` (as admin) checks and repairs corrupted Windows system files.
+> 💡 Reproduce the issue before fixing it. If you can't make it break, you can't prove it's fixed.
 <!-- TIP:END -->
 
 ## Contributions
@@ -83,5 +83,5 @@ Source code lives in [`src/profile_updater`](src/profile_updater), tests in [`te
 </details>
 
 <div align="center">
-<sub><!-- UPDATED:START -->Automatically updated on Dec 12, 2026<!-- UPDATED:END --></sub>
+<sub><!-- UPDATED:START -->Automatically updated on Dec 13, 2026<!-- UPDATED:END --></sub>
 </div>

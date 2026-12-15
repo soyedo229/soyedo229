@@ -54,7 +54,7 @@ class Edu:
 ## Dica de suporte do dia
 
 <!-- TIP:START -->
-> 💡 Reproduza o problema antes de corrigir. Se você não consegue fazer quebrar, não sabe se consertou.
+> 💡 Backup que nunca foi restaurado em teste é só uma esperança.
 <!-- TIP:END -->
 
 ## Contribuições
@@ -83,5 +83,5 @@ O código está em [`src/profile_updater`](src/profile_updater), os testes em [`
 </details>
 
 <div align="center">
-<sub><!-- UPDATED:START -->Atualizado automaticamente em 13/12/2026<!-- UPDATED:END --></sub>
+<sub><!-- UPDATED:START -->Atualizado automaticamente em 15/12/2026<!-- UPDATED:END --></sub>
 </div>

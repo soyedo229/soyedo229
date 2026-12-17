@@ -54,7 +54,7 @@ class Edu:
 ## Dica de suporte do dia
 
 <!-- TIP:START -->
-> 💡 Em banco de produção, rode o `SELECT` com o mesmo `WHERE` antes de pensar em `UPDATE` ou `DELETE`.
+> 💡 O Visualizador de Eventos (`eventvwr.msc`) costuma contar o que o usuário não viu.
 <!-- TIP:END -->
 
 ## Contribuições
@@ -83,5 +83,5 @@ O código está em [`src/profile_updater`](src/profile_updater), os testes em [`
 </details>
 
 <div align="center">
-<sub><!-- UPDATED:START -->Atualizado automaticamente em 16/12/2026<!-- UPDATED:END --></sub>
+<sub><!-- UPDATED:START -->Atualizado automaticamente em 17/12/2026<!-- UPDATED:END --></sub>
 </div>

@@ -54,7 +54,7 @@ class Edu:
 ## Support tip of the day
 
 <!-- TIP:START -->
-> 💡 Event Viewer (`eventvwr.msc`) usually tells you what the user didn't see.
+> 💡 Rebooting fixes it, but understanding why it worked prevents the next ticket.
 <!-- TIP:END -->
 
 ## Contributions
@@ -83,5 +83,5 @@ Source code lives in [`src/profile_updater`](src/profile_updater), tests in [`te
 </details>
 
 <div align="center">
-<sub><!-- UPDATED:START -->Automatically updated on Dec 17, 2026<!-- UPDATED:END --></sub>
+<sub><!-- UPDATED:START -->Automatically updated on Dec 18, 2026<!-- UPDATED:END --></sub>
 </div>

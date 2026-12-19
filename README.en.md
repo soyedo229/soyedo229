@@ -54,7 +54,7 @@ class Edu:
 ## Support tip of the day
 
 <!-- TIP:START -->
-> 💡 Rebooting fixes it, but understanding why it worked prevents the next ticket.
+> 💡 Explain the fix in the user's words, not the system's.
 <!-- TIP:END -->
 
 ## Contributions
@@ -83,5 +83,5 @@ Source code lives in [`src/profile_updater`](src/profile_updater), tests in [`te
 </details>
 
 <div align="center">
-<sub><!-- UPDATED:START -->Automatically updated on Dec 18, 2026<!-- UPDATED:END --></sub>
+<sub><!-- UPDATED:START -->Automatically updated on Dec 19, 2026<!-- UPDATED:END --></sub>
 </div>

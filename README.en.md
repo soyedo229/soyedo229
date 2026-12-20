@@ -54,7 +54,7 @@ class Edu:
 ## Support tip of the day
 
 <!-- TIP:START -->
-> 💡 Explain the fix in the user's words, not the system's.
+> 💡 `Win + V` opens clipboard history (once enabled in Settings).
 <!-- TIP:END -->
 
 ## Contributions
@@ -83,5 +83,5 @@ Source code lives in [`src/profile_updater`](src/profile_updater), tests in [`te
 </details>
 
 <div align="center">
-<sub><!-- UPDATED:START -->Automatically updated on Dec 19, 2026<!-- UPDATED:END --></sub>
+<sub><!-- UPDATED:START -->Automatically updated on Dec 20, 2026<!-- UPDATED:END --></sub>
 </div>

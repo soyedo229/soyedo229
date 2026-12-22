@@ -54,7 +54,7 @@ class Edu:
 ## Support tip of the day
 
 <!-- TIP:START -->
-> 💡 Change one thing at a time. Change three and it works? You don't know which one fixed it.
+> 💡 `netstat -ano` shows which process is using each port. Handy for "port already in use".
 <!-- TIP:END -->
 
 ## Contributions
@@ -83,5 +83,5 @@ Source code lives in [`src/profile_updater`](src/profile_updater), tests in [`te
 </details>
 
 <div align="center">
-<sub><!-- UPDATED:START -->Automatically updated on Dec 21, 2026<!-- UPDATED:END --></sub>
+<sub><!-- UPDATED:START -->Automatically updated on Dec 22, 2026<!-- UPDATED:END --></sub>
 </div>

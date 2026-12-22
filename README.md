@@ -54,7 +54,7 @@ class Edu:
 ## Dica de suporte do dia
 
 <!-- TIP:START -->
-> 💡 Mude uma coisa de cada vez. Se mudar três e funcionar, você não sabe qual delas resolveu.
+> 💡 `netstat -ano` mostra quais processos estão usando cada porta. Útil quando "a porta já está em uso".
 <!-- TIP:END -->
 
 ## Contribuições
@@ -83,5 +83,5 @@ O código está em [`src/profile_updater`](src/profile_updater), os testes em [`
 </details>
 
 <div align="center">
-<sub><!-- UPDATED:START -->Atualizado automaticamente em 21/12/2026<!-- UPDATED:END --></sub>
+<sub><!-- UPDATED:START -->Atualizado automaticamente em 22/12/2026<!-- UPDATED:END --></sub>
 </div>

@@ -48,13 +48,14 @@ class Edu:
 ## Recent activity
 
 <!-- ACTIVITY:START -->
+- 🌱 Created branch `main` in [soyedo229/sabrina](https://github.com/soyedo229/sabrina) <sub>· Dec 22, 2026</sub>
 - 🌍 Made [soyedo229/soyedo229](https://github.com/soyedo229/soyedo229) public <sub>· Dec 7, 2026</sub>
 <!-- ACTIVITY:END -->
 
 ## Support tip of the day
 
 <!-- TIP:START -->
-> 💡 `netstat -ano` shows which process is using each port. Handy for "port already in use".
+> 💡 Ask when it started and whether it affects other users. That alone rules out half the hypotheses.
 <!-- TIP:END -->
 
 ## Contributions
@@ -83,5 +84,5 @@ Source code lives in [`src/profile_updater`](src/profile_updater), tests in [`te
 </details>
 
 <div align="center">
-<sub><!-- UPDATED:START -->Automatically updated on Dec 22, 2026<!-- UPDATED:END --></sub>
+<sub><!-- UPDATED:START -->Automatically updated on Dec 23, 2026<!-- UPDATED:END --></sub>
 </div>

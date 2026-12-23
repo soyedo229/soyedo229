@@ -48,13 +48,14 @@ class Edu:
 ## Atividade recente
 
 <!-- ACTIVITY:START -->
+- 🌱 Criou a branch `main` em [soyedo229/sabrina](https://github.com/soyedo229/sabrina) <sub>· 22/12/2026</sub>
 - 🌍 Tornou público o repositório [soyedo229/soyedo229](https://github.com/soyedo229/soyedo229) <sub>· 07/12/2026</sub>
 <!-- ACTIVITY:END -->
 
 ## Dica de suporte do dia
 
 <!-- TIP:START -->
-> 💡 `netstat -ano` mostra quais processos estão usando cada porta. Útil quando "a porta já está em uso".
+> 💡 Pergunte quando o problema começou e se acontece com outros usuários. Isso já elimina metade das hipóteses.
 <!-- TIP:END -->
 
 ## Contribuições
@@ -83,5 +84,5 @@ O código está em [`src/profile_updater`](src/profile_updater), os testes em [`
 </details>
 
 <div align="center">
-<sub><!-- UPDATED:START -->Atualizado automaticamente em 22/12/2026<!-- UPDATED:END --></sub>
+<sub><!-- UPDATED:START -->Atualizado automaticamente em 23/12/2026<!-- UPDATED:END --></sub>
 </div>

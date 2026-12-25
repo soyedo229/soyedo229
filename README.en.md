@@ -55,7 +55,7 @@ class Edu:
 ## Support tip of the day
 
 <!-- TIP:START -->
-> 💡 `git log --oneline --graph` gives a quick, clean view of a project's history.
+> 💡 Close the ticket only after the user confirms. Fixed for you isn't fixed for them.
 <!-- TIP:END -->
 
 ## Contributions
@@ -84,5 +84,5 @@ Source code lives in [`src/profile_updater`](src/profile_updater), tests in [`te
 </details>
 
 <div align="center">
-<sub><!-- UPDATED:START -->Automatically updated on Dec 24, 2026<!-- UPDATED:END --></sub>
+<sub><!-- UPDATED:START -->Automatically updated on Dec 25, 2026<!-- UPDATED:END --></sub>
 </div>

@@ -55,7 +55,7 @@ class Edu:
 ## Dica de suporte do dia
 
 <!-- TIP:START -->
-> 💡 `git log --oneline --graph` dá uma visão rápida e limpa do histórico do projeto.
+> 💡 Feche o chamado só depois de confirmar com o usuário. Resolvido para você não é resolvido para ele.
 <!-- TIP:END -->
 
 ## Contribuições
@@ -84,5 +84,5 @@ O código está em [`src/profile_updater`](src/profile_updater), os testes em [`
 </details>
 
 <div align="center">
-<sub><!-- UPDATED:START -->Atualizado automaticamente em 24/12/2026<!-- UPDATED:END --></sub>
+<sub><!-- UPDATED:START -->Atualizado automaticamente em 25/12/2026<!-- UPDATED:END --></sub>
 </div>

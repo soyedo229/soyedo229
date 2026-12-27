@@ -55,7 +55,7 @@ class Edu:
 ## Support tip of the day
 
 <!-- TIP:START -->
-> 💡 Before asking for a user's password, look for a way to fix it without one. There usually is.
+> 💡 Before anything else, ask: what changed since the last time it worked?
 <!-- TIP:END -->
 
 ## Contributions
@@ -84,5 +84,5 @@ Source code lives in [`src/profile_updater`](src/profile_updater), tests in [`te
 </details>
 
 <div align="center">
-<sub><!-- UPDATED:START -->Automatically updated on Dec 26, 2026<!-- UPDATED:END --></sub>
+<sub><!-- UPDATED:START -->Automatically updated on Dec 27, 2026<!-- UPDATED:END --></sub>
 </div>

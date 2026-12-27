@@ -55,7 +55,7 @@ class Edu:
 ## Dica de suporte do dia
 
 <!-- TIP:START -->
-> 💡 Antes de pedir a senha do usuário, veja se existe um jeito de resolver sem ela. Quase sempre existe.
+> 💡 Antes de qualquer coisa, pergunte: o que mudou desde a última vez que funcionou?
 <!-- TIP:END -->
 
 ## Contribuições
@@ -84,5 +84,5 @@ O código está em [`src/profile_updater`](src/profile_updater), os testes em [`
 </details>
 
 <div align="center">
-<sub><!-- UPDATED:START -->Atualizado automaticamente em 26/12/2026<!-- UPDATED:END --></sub>
+<sub><!-- UPDATED:START -->Atualizado automaticamente em 27/12/2026<!-- UPDATED:END --></sub>
 </div>

@@ -55,7 +55,7 @@ class Edu:
 ## Dica de suporte do dia
 
 <!-- TIP:START -->
-> 💡 Antes de qualquer coisa, pergunte: o que mudou desde a última vez que funcionou?
+> 💡 Um print do erro vale mais do que "deu um erro aqui". Peça sempre a mensagem completa.
 <!-- TIP:END -->
 
 ## Contribuições
@@ -84,5 +84,5 @@ O código está em [`src/profile_updater`](src/profile_updater), os testes em [`
 </details>
 
 <div align="center">
-<sub><!-- UPDATED:START -->Atualizado automaticamente em 27/12/2026<!-- UPDATED:END --></sub>
+<sub><!-- UPDATED:START -->Atualizado automaticamente em 28/12/2026<!-- UPDATED:END --></sub>
 </div>

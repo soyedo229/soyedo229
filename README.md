@@ -55,7 +55,7 @@ class Edu:
 ## Dica de suporte do dia
 
 <!-- TIP:START -->
-> 💡 Um print do erro vale mais do que "deu um erro aqui". Peça sempre a mensagem completa.
+> 💡 `Ctrl + Shift + Esc` abre o Gerenciador de Tarefas direto, sem passar pelo `Ctrl + Alt + Del`.
 <!-- TIP:END -->
 
 ## Contribuições
@@ -84,5 +84,5 @@ O código está em [`src/profile_updater`](src/profile_updater), os testes em [`
 </details>
 
 <div align="center">
-<sub><!-- UPDATED:START -->Atualizado automaticamente em 28/12/2026<!-- UPDATED:END --></sub>
+<sub><!-- UPDATED:START -->Atualizado automaticamente em 29/12/2026<!-- UPDATED:END --></sub>
 </div>

@@ -55,7 +55,7 @@ class Edu:
 ## Support tip of the day
 
 <!-- TIP:START -->
-> 💡 A screenshot of the error beats "something broke". Always ask for the full message.
+> 💡 `Ctrl + Shift + Esc` opens Task Manager directly, no need for `Ctrl + Alt + Del`.
 <!-- TIP:END -->
 
 ## Contributions
@@ -84,5 +84,5 @@ Source code lives in [`src/profile_updater`](src/profile_updater), tests in [`te
 </details>
 
 <div align="center">
-<sub><!-- UPDATED:START -->Automatically updated on Dec 28, 2026<!-- UPDATED:END --></sub>
+<sub><!-- UPDATED:START -->Automatically updated on Dec 29, 2026<!-- UPDATED:END --></sub>
 </div>

@@ -55,7 +55,7 @@ class Edu:
 ## Support tip of the day
 
 <!-- TIP:START -->
-> 💡 Write the fix down while it's still fresh. Future you will be grateful.
+> 💡 `Win + Shift + S` captures part of the screen. Great for screenshots without exposing sensitive data.
 <!-- TIP:END -->
 
 ## Contributions
@@ -84,5 +84,5 @@ Source code lives in [`src/profile_updater`](src/profile_updater), tests in [`te
 </details>
 
 <div align="center">
-<sub><!-- UPDATED:START -->Automatically updated on Dec 31, 2026<!-- UPDATED:END --></sub>
+<sub><!-- UPDATED:START -->Automatically updated on Jan 1, 2027<!-- UPDATED:END --></sub>
 </div>
